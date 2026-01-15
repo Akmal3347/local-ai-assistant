@@ -1,0 +1,8 @@
+openai-whisper
+ollama
+SpeechRecognition
+pyaudio
+numpy
+pyttsx3
+colorama
+keyboard
